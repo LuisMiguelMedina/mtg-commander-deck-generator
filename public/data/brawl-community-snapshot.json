@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-11-09T06:17:48.126Z",
+  "generatedAt": "2026-11-16T06:20:46.474Z",
   "topCommanders": {
     "source": "archidekt",
     "names": [
-      "Super Strength",
-      "Reptil, Dinomorpher",
-      "Kuja, Genome Sorcerer // Trance Kuja, Fate Defied",
-      "Laughing Jasper Flint",
-      "Helga, Skittish Seer",
-      "Glarb, Calamity's Augur",
-      "Codie, Ravenous Codex",
-      "The Astonishing Ant-Man",
-      "Sarkhan, Soul Aflame",
-      "Winter, Misanthropic Guide",
-      "Maralen, Fae Ascendant",
+      "Niv-Mizzet, Parun",
+      "Borborygmos",
+      "Ureni of the Unwritten",
       "Kwia Vigorbloom",
-      "High Perfect Morcant",
-      "Vivien Reid",
-      "Wan Shi Tong, Librarian",
-      "Caradora, Heart of Alacria",
+      "Captain Benjamin Sisko",
+      "Niv-Mizzet, Visionary",
+      "Helga, Skittish Seer",
+      "Alesha, Who Laughs at Fate // Alesha, Who Laughs at Fate",
       "Toggo, Goblin Weaponsmith",
       "Akiri, Line-Slinger",
-      "Aerid Konstrari",
-      "Sokka, Tenacious Tactician",
-      "Beluna Grandsquall // Seek Thrills",
-      "Ozai, the Phoenix King",
+      "Fire Lord Azula",
+      "Kuja, Genome Sorcerer // Trance Kuja, Fate Defied",
+      "Giada, Font of Hope",
       "Denzilore Fatehold",
-      "Niv-Mizzet, Visionary"
+      "Jace, Reality Sculptor",
+      "Alela, Artful Provocateur",
+      "Syr Gwyn, Hero of Ashvale",
+      "Lucky the Pizza Dog",
+      "Phelia, Exuberant Shepherd",
+      "Gishath, Sun's Avatar",
+      "The Wise Mothman",
+      "Pantlaza, Sun-Favored",
+      "Valgavoth, Harrower of Souls",
+      "Elspeth, Storm Slayer"
     ],
     "limitedData": false
   },
@@ -3448,880 +3448,857 @@
       ],
       "limitedData": true
     },
-    "kuja, genome sorcerer // trance kuja, fate defied": {
+    "kwia vigorbloom": {
       "source": "archidekt",
-      "numDecks": 3,
+      "numDecks": 2,
       "cards": [
         {
-          "name": "Abrade",
+          "name": "Solarium Sentry",
           "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Feed the Swarm",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Guttersnipe",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Coruscation Mage",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Untimely Malfunction",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Blazemire Verge",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Black Mage's Rod",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Circle of Power",
-          "inclusion": 67,
           "count": 2
         },
         {
-          "name": "Not Dead After All",
-          "inclusion": 67,
+          "name": "Exemplar of Light",
+          "inclusion": 100,
           "count": 2
+        },
+        {
+          "name": "Elspeth, Storm Slayer",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Erode",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Germinate Recruits",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Craterhoof Behemoth",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Forest",
+          "inclusion": 100,
+          "count": 15
+        },
+        {
+          "name": "Plains",
+          "inclusion": 100,
+          "count": 23
+        },
+        {
+          "name": "Greenhouse Propagator",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Authority of the Consuls",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Curious Farm Animals",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Liliana the Faultless",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Haliya, Guided by Light",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Belladonna Took",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Exalted Sunborn",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Vigorbloom Charm",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Jadzia Dax, Living Legacy",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Scavenging Ooze",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Doubling Season",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Evendo, Waking Haven",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Overgrown Farmland",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Bloom Tender",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Badgermole Cub",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "The Mind Stone",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Great Forest Druid",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Radagast of Rhosgobel",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "The Earth Crystal",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Gleaming Splendor",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Nature's Rhythm",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Good-Fortune Unicorn",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Earth Kingdom General",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Lita, Little Orphan Amphibian",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "The Unbeatable Squirrel Girl",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Restoration Magic",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Teyo, Lightshield Expert",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Crib Swap",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Dr. Leonard \"Bones\" McCoy",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Risa",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Ba Sing Se",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Birnin Zana Plaza",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Blossoming Sands",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Temple Garden",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Gathering Place",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Starting Town",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Abandoned Air Temple",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Bloombrute",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Enduring Innocence",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Case of the Uneaten Feast",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Hop to It",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Caretaker's Talent",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Cat Collector",
+          "inclusion": 50,
+          "count": 1
         },
         {
           "name": "Arcane Signet",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Cornered by Black Mages",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Mysidian Elder",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Black Waltz No. 3",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Lindblum, Industrial Regency // Mage Siege",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Judith, Carnage Connoisseur",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Tersa Lightshatter",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Thrill of Possibility",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Command Tower",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Demand Answers",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Withering Torment",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Return the Favor",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Overkill",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Suplex",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Mountain",
-          "inclusion": 67,
-          "count": 20
-        },
-        {
-          "name": "Swamp",
-          "inclusion": 67,
-          "count": 20
-        },
-        {
-          "name": "Queen Brahne",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Red Mage's Rapier",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Thunder Magic",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Raucous Theater",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Phyrexian Arena",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Boltwave",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Grab the Prize",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Artist's Talent",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Roaming Throne",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Firebrand Archer",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Risky Shortcut",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Vincent's Limit Break",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Garland, Knight of Cornelia // Chaos, the Endless",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Summon: G.F. Cerberus",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Laughing Mad",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Summon: Esper Ramuh",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Exsanguinate",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Command the Stage",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Ingris Stingerquill",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Fire Magic",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Tomik, Izzet Sparkmage",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Evolving Wilds",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Bloodfell Caves",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Rogue's Passage",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Terramorphic Expanse",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Temple of Malice",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "The Fire Crystal",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "The Darkness Crystal",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Lavaspur Boots",
-          "inclusion": 33,
+          "inclusion": 50,
           "count": 1
         },
         {
           "name": "Swiftfoot Boots",
-          "inclusion": 33,
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Burst Lightning",
-          "inclusion": 33,
+          "name": "Hinterland Sanctifier",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Explosive Derailment",
-          "inclusion": 33,
+          "name": "Voice of Victory",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Ring of the Lucii",
-          "inclusion": 33,
+          "name": "Moonshaker Cavalry",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Stormsplitter",
-          "inclusion": 33,
+          "name": "Enlightened Confidant",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Monstrous Rage",
-          "inclusion": 33,
+          "name": "Ajani Resolute",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Wrenn's Resolve",
-          "inclusion": 33,
+          "name": "Llanowar Elves",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Dark Confidant",
-          "inclusion": 33,
+          "name": "Virulent Emissary",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Ojer Axonil, Deepest Might // Temple of Power",
-          "inclusion": 33,
+          "name": "Unflinching Hortimancer",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Electrostatic Infantry",
-          "inclusion": 33,
+          "name": "Essence Channeler",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Slickshot Show-Off",
-          "inclusion": 33,
+          "name": "Lifecreed Duo",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Twinflame Tyrant",
-          "inclusion": 33,
+          "name": "Vigorbloom Vanguard // Seed Suture",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Blackcleave Cliffs",
-          "inclusion": 33,
+          "name": "Comforting Counsel",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Crackling Cyclops",
-          "inclusion": 33,
+          "name": "Lush Portico",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Virtue of Courage // Embereth Blaze",
-          "inclusion": 33,
+          "name": "Hushwood Verge",
+          "inclusion": 50,
           "count": 1
         },
         {
-          "name": "Three Tree City",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Go for the Throat",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Undying Malice",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Blasphemous Edict",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Shock",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Fabled Passage",
-          "inclusion": 33,
+          "name": "Titanbones, Towering Heart",
+          "inclusion": 50,
           "count": 1
         }
       ],
       "limitedData": true
     },
-    "laughing jasper flint": {
+    "captain benjamin sisko": {
       "source": "archidekt",
-      "numDecks": 3,
+      "numDecks": 1,
       "cards": [
         {
-          "name": "Mountain",
+          "name": "Sandsteppe Citadel",
           "inclusion": 100,
-          "count": 23
+          "count": 1
         },
         {
-          "name": "Swiftfoot Boots",
+          "name": "Riku of Many Paths",
           "inclusion": 100,
-          "count": 3
+          "count": 1
         },
         {
-          "name": "Vadmir, New Blood",
+          "name": "Island",
           "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Vial Smasher, Gleeful Grenadier",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Kaervek, the Punisher",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Gisa, the Hellraiser",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Withering Torment",
-          "inclusion": 100,
-          "count": 3
+          "count": 1
         },
         {
           "name": "Swamp",
           "inclusion": 100,
-          "count": 27
-        },
-        {
-          "name": "Arcane Signet",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Command Tower",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Flamecache Gecko",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Iridescent Vinelasher",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Gev, Scaled Scorch",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Generous Plunderer",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Thought-Stalker Warlock",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Gonti, Night Minister",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Rakdos, the Muscle",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "At Knifepoint",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Abrade",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Razorkin Needlehead",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Hearthborn Battler",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Temple of Malice",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Restless Vents",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Fabled Passage",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Blazemire Verge",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Jagged Barrens",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Rockface Village",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Bolt Bend",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Feed the Swarm",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Hellspur Posse Boss",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Magda, the Hoardmaster",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Mourner's Surprise",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Rodeo Pyromancers",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Shoot the Sheriff",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Tinybones, the Pickpocket",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Untimely Malfunction",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Caught in the Crossfire",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Fell",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Hellspur Brute",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Vaan, Street Thief",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Greedy Freebooter",
-          "inclusion": 33,
           "count": 1
         },
         {
-          "name": "Forsaken Miner",
-          "inclusion": 33,
+          "name": "Forest",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Split Up",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Hired Claw",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Fireglass Mentor",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Breeches, Eager Pillager",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Rakish Crew",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Bandit's Haul",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Torch the Tower",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Burst Lightning",
-          "inclusion": 33,
+          "name": "Kindred Judgment",
+          "inclusion": 100,
           "count": 1
         },
         {
           "name": "Bitter Triumph",
-          "inclusion": 33,
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Scales of Shale",
-          "inclusion": 33,
+          "name": "Temple Garden",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Lightning Strike",
-          "inclusion": 33,
+          "name": "Get Lost",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Villainous Wrath",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Abrade",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Federation Outpost",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "The Unicomplex",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Quark's Bar",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Insidious Fungus",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Return from the Wilds",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Q Continuum",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Lost Jitte",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Cavern of Souls",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Ni'Var Science Academy",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Jett Reno, Problem Solver",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Melkotian Adjudicator",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Tell Me What You See",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Elim Garak, Simple Tailor",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Fatehold Charm",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Obsidian Order Operative",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Glimpse the Core",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Cosmium Confluence",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Dance of the Tumbleweeds",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Lita, Little Orphan Amphibian",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Charming Prince",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Test of Conviction",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "U.S.S. Discovery, at Black Alert",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Captain Jean-Luc Picard",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Deanna Troi, Psychic Counsel",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Academy Instructor",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Phantom Interference",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Three Steps Ahead",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Get Out",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Confusticate and Bebother",
+          "inclusion": 100,
           "count": 1
         },
         {
           "name": "Patchwork Banner",
-          "inclusion": 33,
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Enduring Courage",
-          "inclusion": 33,
+          "name": "Season of Gathering",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Scrawling Crawler",
-          "inclusion": 33,
+          "name": "Cosmogrand Zenith",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Master of Barbs",
-          "inclusion": 33,
+          "name": "Hallowed Fountain",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Gastal Thrillseeker",
-          "inclusion": 33,
+          "name": "Watery Grave",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Raucous Theater",
-          "inclusion": 33,
+          "name": "Blood Crypt",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Akul the Unrepentant",
-          "inclusion": 33,
+          "name": "Sacred Foundry",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Amonkhet Raceway",
-          "inclusion": 33,
+          "name": "Lonely Arroyo",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Archenemy's Charm",
-          "inclusion": 33,
+          "name": "Creosote Heath",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Consumed by Greed",
-          "inclusion": 33,
+          "name": "Arcane Signet",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Far Fortune, End Boss",
-          "inclusion": 33,
+          "name": "Command Tower",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Long Goodbye",
-          "inclusion": 33,
+          "name": "Enduring Vitality",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Massacre Girl, Known Killer",
-          "inclusion": 33,
+          "name": "Pit of Offerings",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Molten Collapse",
-          "inclusion": 33,
+          "name": "Forgotten Monument",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Mudflat Village",
-          "inclusion": 33,
+          "name": "Echoing Deeps",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Nowhere to Run",
-          "inclusion": 33,
+          "name": "Multiversal Passage",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Rakdos, Patron of Chaos",
-          "inclusion": 33,
+          "name": "Starting Town",
+          "inclusion": 100,
+          "count": 1
+        }
+      ],
+      "limitedData": true
+    },
+    "niv-mizzet, visionary": {
+      "source": "archidekt",
+      "numDecks": 1,
+      "cards": [
+        {
+          "name": "Sol Ring",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Razortrap Gorge",
-          "inclusion": 33,
+          "name": "Mana Geyser",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Servant of the Stinger",
-          "inclusion": 33,
+          "name": "Blazing Firesinger // Seething Song",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Soulstone Sanctuary",
-          "inclusion": 33,
+          "name": "Fascination",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Strategic Betrayal",
-          "inclusion": 33,
+          "name": "Stroke of Genius",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "The Infamous Cruelclaw",
-          "inclusion": 33,
+          "name": "Aetherize",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Tinybones Joins Up",
-          "inclusion": 33,
+          "name": "Control Magic",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Zuko, Conflicted",
-          "inclusion": 33,
+          "name": "Wizard's Spellbook",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Chainsaw",
-          "inclusion": 33,
+          "name": "Sentinel Tower",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Deathmark",
-          "inclusion": 33,
+          "name": "Ral, Storm Conduit",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Gastal Raider",
-          "inclusion": 33,
+          "name": "Pyromancer's Goggles",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Leyline of the Void",
-          "inclusion": 33,
+          "name": "Sphinx-Bone Wand",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Pyroclasm",
-          "inclusion": 33,
+          "name": "Teach by Example",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Rakdos Joins Up",
-          "inclusion": 33,
+          "name": "Galvanic Iteration",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Waltz of Rage",
-          "inclusion": 33,
+          "name": "Mirari",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Endrider Spikespitter",
-          "inclusion": 33,
+          "name": "Mind Spring",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Triple Triad",
-          "inclusion": 33,
+          "name": "Overflowing Insight",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Demand Answers",
-          "inclusion": 33,
+          "name": "Expansion // Explosion",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Rush of Dread",
-          "inclusion": 33,
+          "name": "Abrade",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Take for a Ride",
-          "inclusion": 33,
+          "name": "Counterspell",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Not Dead After All",
-          "inclusion": 33,
+          "name": "Gust of Wind",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Virtue of Persistence // Locthwain Scorn",
-          "inclusion": 33,
+          "name": "Unauthorized Exit",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Brimstone Roundup",
-          "inclusion": 33,
+          "name": "Lava Spike",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Etali, Primal Storm",
-          "inclusion": 33,
+          "name": "Ionize",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Blood Hustler",
-          "inclusion": 33,
+          "name": "Skewer the Critics",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Charming Scoundrel",
-          "inclusion": 33,
+          "name": "Fire // Ice",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Roaming Throne",
-          "inclusion": 33,
+          "name": "Flames of the Firebrand",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Unstoppable Slasher",
-          "inclusion": 33,
+          "name": "Lightning Strike",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Outlaws' Fury",
-          "inclusion": 33,
+          "name": "Rift Bolt",
+          "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Fake Your Own Death",
-          "inclusion": 33,
+          "name": "Chain Lightning",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Tarfire",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Shock",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Blaze",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Nevinyrral's Disk",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Glamdring, Foe-hammer // Gleam of Death",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Wizard Class",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Reliquary Tower",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Spellbook",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Galazeth Prismari",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Arcanis the Omnipotent",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Thousand-Year Storm",
+          "inclusion": 100,
           "count": 1
         }
       ],
@@ -4934,1247 +4911,6 @@
       ],
       "limitedData": false
     },
-    "glarb, calamity's augur": {
-      "source": "archidekt",
-      "numDecks": 3,
-      "cards": [
-        {
-          "name": "Into the Flood Maw",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Fabled Passage",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Undercity Sewers",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Underground Mortuary",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Hedge Maze",
-          "inclusion": 100,
-          "count": 3
-        },
-        {
-          "name": "Forest",
-          "inclusion": 67,
-          "count": 5
-        },
-        {
-          "name": "Bitter Triumph",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Deadly Cover-Up",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Three Steps Ahead",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Consult the Star Charts",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Season of Weaving",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Command Tower",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Restless Cottage",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Watery Grave",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Breeding Pool",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Aftermath Analyst",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Spell Pierce",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Fangkeeper's Familiar",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Essence Scatter",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Tender Wildguide",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Assassin's Trophy",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Willowrush Verge",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Wastewood Verge",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Gloomlake Verge",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Overgrown Tomb",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Lumra, Bellow of the Woods",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Island",
-          "inclusion": 67,
-          "count": 6
-        },
-        {
-          "name": "Swamp",
-          "inclusion": 67,
-          "count": 4
-        },
-        {
-          "name": "Botanical Sanctum",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Blooming Marsh",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Feed the Cycle",
-          "inclusion": 67,
-          "count": 2
-        },
-        {
-          "name": "Ring of the Lucii",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Shoot the Sheriff",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Vicious Rivalry",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Unable to Scream",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Muldrotha, the Gravetide",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Spell Snare",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Witness Protection",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Ugin, Eye of the Storms",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Overlord of the Balemurk",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Overlord of the Hauntwoods",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Koma, World-Eater",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Fountainport",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Momentum Breaker",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Kaito, Bane of Nightmares",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Disdainful Stroke",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Llanowar Elves",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Arcane Signet",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Twitching Doll",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "The Theorist, Jace Beleren",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Heritage Reclamation",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Kellan, Inquisitive Prodigy // Tail the Suspect",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Shipwreck Marsh",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Quantum Riddler",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Season of Loss",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Multiversal Passage",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Awaken the Honored Dead",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Dreamroot Cascade",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Deathcap Glade",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Abhorrent Oculus",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Starting Town",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Opulent Palace",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Ancient Cornucopia",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Mistrise Village",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Stock Up",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Aetherize",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Wan Shi Tong, Librarian",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Up the Beanstalk",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Auroral Procession",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Agna Qel'a",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Duress",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Blossoming Tortoise",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Dispelling Exhale",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Dark Deed",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Disruptive Stormbrood // Petty Revenge",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Emeritus of Ideation // Ancestral Recall",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Flow State",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Deceit",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Eddymurk Crab",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Ghost Vacuum",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Glacierwood Siege",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Emeritus of Abundance // Regrowth",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Firdoch Core",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Glen Elendra's Answer",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Mudflat Village",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Lilypad Village",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Restless Reef",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Oakhollow Village",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Darkslick Shores",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Plumecreed Escort",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Dour Port-Mage",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Thundertrap Trainer",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Dazzling Denial",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Restless Vinestalk",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Yavimaya Coast",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Splash Portal",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Bonebind Orator",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Darkstar Augur",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Fell",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Nocturnal Hunger",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Innkeeper's Talent",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Overprotect",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Shore Up",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Sunshower Druid",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Valley Mightcaller",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Rottenmouth Viper",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Maha, Its Feathers Night",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Hidden Grotto",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Three Tree City",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Uncharted Haven",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Heaped Harvest",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Three Tree Rootweaver",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Ygra, Eater of All",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Pond Prophet",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Clement, the Worrywort",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Lilysplash Mentor",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Clifftop Lookout",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Underground River",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Llanowar Wastes",
-          "inclusion": 33,
-          "count": 1
-        },
-        {
-          "name": "Polliwallop",
-          "inclusion": 33,
-          "count": 1
-        }
-      ],
-      "limitedData": true
-    },
-    "codie, ravenous codex": {
-      "source": "archidekt",
-      "numDecks": 1,
-      "cards": [
-        {
-          "name": "Arcane Signet",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Carnivorous Cultivator // Enroot",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Plains",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Cori-Steel Cutter",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Diviner of Victory // Unwind History",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Doc Aurlock, Grizzled Genius",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Elite Interceptor // Rejoinder",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Emeritus of Abundance // Regrowth",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Emeritus of Conflict // Lightning Bolt",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Emeritus of Ideation // Ancestral Recall",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Emeritus of Woe // Demonic Tutor",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Eshki Dragonclaw",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Fatehold Chronologist // Peer Review",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Capital City",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Geist of Saint Thalia",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Get Lost",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Goblin Glasswright // Craft with Pride",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Harmonized Trio // Brainstorm",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Heartwood Crafter // Soul Tether",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Imprisoned in the Moon",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Improvisation Capstone",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Thornwood Falls",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Jadzi, Steward of Fate // Oracle's Gift",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Kuja, Genome Sorcerer // Trance Kuja, Fate Defied",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Maelstrom Artisan // Rocket Volley",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Molten-Core Maestro",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Command Tower",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Rugged Highlands",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Pompous Battlemage // Improvised Act",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Ral, Crackling Wit",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "River's Rebuke",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Sanar, Unfinished Genius // Wild Idea",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Skycoach Conductor // All Aboard",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Stingerquill Voxmancer // Vicious Verse",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Studious First-Year // Rampant Growth",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Temple of Plenty",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Vastlands Scavenger // Bind to Life",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Vivi Ornitier",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Vraska, Soul of Stone",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Woodwork Prodigy // Soul Tether",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Helping Hand",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Temple of Mystery",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Evolving Wilds",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Riverpyre Verge",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Temple of Abandon",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Swiftwater Cliffs",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Forest",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Island",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Swamp",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Mountain",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Stormcarved Coast",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Blossoming Sands",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Simic Guildgate",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Temple of Epiphany",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Escape Tunnel",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Terramorphic Expanse",
-          "inclusion": 100,
-          "count": 1
-        },
-        {
-          "name": "Uncharted Haven",
-          "inclusion": 100,
-          "count": 1
-        }
-      ],
-      "limitedData": true
-    },
-    "ozai, the phoenix king": {
-      "source": "archidekt",
-      "numDecks": 2,
-      "cards": [
-        {
-          "name": "Vindictive Warden",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Cruel Administrator",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Lightning Strike",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "The Last Agni Kai",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Firebender Ascension",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Sozin's Comet",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Realm of Koh",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Swamp",
-          "inclusion": 100,
-          "count": 18
-        },
-        {
-          "name": "Mountain",
-          "inclusion": 100,
-          "count": 17
-        },
-        {
-          "name": "Zuko, Exiled Prince",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "The Legend of Roku // Avatar Roku",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Firebending Lesson",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Heartless Act",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Iroh's Demonstration",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "How to Start a Riot",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Combustion Man",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Combustion Technique",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Fire Sages",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Jeong Jeong, the Deserter",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Ozai's Cruelty",
-          "inclusion": 100,
-          "count": 2
-        },
-        {
-          "name": "Fire Lord Ozai",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Zhao, Ruthless Admiral",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Zuko, Conflicted",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Redirect Lightning",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Fated Firepower",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Fire Nation Palace",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Firebending Student",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Boiling Rock Prison",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Secret Tunnel",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "The Rise of Sozin // Fire Lord Sozin",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Price of Freedom",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Fire Nation Attacks",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Mai, Scornful Striker",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Solstice Revelations",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Day of Black Sun",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Epic Downfall",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Obsessive Pursuit",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Azula, On the Hunt",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Zuko's Conviction",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "The Fire Nation Drill",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Cunning Maneuver",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Corrupt Court Official",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "War Balloon",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Energybending",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Rumble Arena",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Wolfbat",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Buzzard-Wasp Colony",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Treetop Freedom Fighters",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "White Lotus Hideout",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Canyon Crawler",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Twin Blades",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Mongoose Lizard",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Bumi Bash",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Mai, Jaded Edge",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Ruinous Waterbending",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Lo and Li, Twin Tutors",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Fire Nation Cadets",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Yuyan Archers",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "The Cave of Two Lovers",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Deadly Precision",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Boiling Rock Rioter",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Rough Rhino Cavalry",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Callous Inspector",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Wartime Protestors",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Pirate Peddlers",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Merchant of Many Hats",
-          "inclusion": 50,
-          "count": 1
-        },
-        {
-          "name": "Ty Lee, Artful Acrobat",
-          "inclusion": 50,
-          "count": 1
-        }
-      ],
-      "limitedData": true
-    },
     "denzilore fatehold": {
       "source": "archidekt",
       "numDecks": 2,
@@ -6372,213 +5108,2151 @@
       ],
       "limitedData": true
     },
-    "niv-mizzet, visionary": {
+    "jace, reality sculptor": {
       "source": "archidekt",
       "numDecks": 1,
       "cards": [
+        {
+          "name": "Island",
+          "inclusion": 100,
+          "count": 24
+        },
+        {
+          "name": "Consult the Star Charts",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Failed Fording",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Jace Reawakened",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Solemn Simulacrum",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "PuPu UFO",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Burnished Hart",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Troop of Ponies",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Deduce",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Unable to Scream",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Scampering Surveyor",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Scrawling Crawler",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Boomerang Basics",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Stormchaser's Talent",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Desculpting Blast",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Bounce Off",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Get Out",
+          "inclusion": 100,
+          "count": 1
+        },
         {
           "name": "Aetherize",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Control Magic",
+          "name": "Enduring Curiosity",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Wizard's Spellbook",
+          "name": "River's Rebuke",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Thousand-Year Storm",
+          "name": "Season of Weaving",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Sentinel Tower",
+          "name": "Hide on the Ceiling",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Ral, Storm Conduit",
+          "name": "An Offer You Can't Refuse",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Retrofitter Foundry",
+          "name": "Opt",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Pyromancer's Goggles",
+          "name": "Three Steps Ahead",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Sphinx-Bone Wand",
+          "name": "Disdainful Stroke",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Frantic Search",
+          "name": "Essence Scatter",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Teach by Example",
+          "name": "Long River's Pull",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Galvanic Iteration",
+          "name": "Stock Up",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Mirari",
+          "name": "Mana Sculpt",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Mind Spring",
+          "name": "Refute",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Overflowing Insight",
+          "name": "Twist Reality",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Expansion // Explosion",
+          "name": "Glen Elendra's Answer",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Abrade",
+          "name": "Wan Shi Tong, Librarian",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Counterspell",
+          "name": "Floodpits Drowner",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Gust of Wind",
+          "name": "Quick Study",
+          "inclusion": 100,
+          "count": 1
+        }
+      ],
+      "limitedData": true
+    },
+    "alela, artful provocateur": {
+      "source": "archidekt",
+      "numDecks": 16,
+      "cards": [
+        {
+          "name": "Arcane Signet",
+          "inclusion": 94,
+          "count": 15
+        },
+        {
+          "name": "Command Tower",
+          "inclusion": 81,
+          "count": 13
+        },
+        {
+          "name": "Heraldic Banner",
+          "inclusion": 75,
+          "count": 12
+        },
+        {
+          "name": "Arcanist's Owl",
+          "inclusion": 75,
+          "count": 12
+        },
+        {
+          "name": "Conclave Tribunal",
+          "inclusion": 69,
+          "count": 11
+        },
+        {
+          "name": "Temple of Silence",
+          "inclusion": 69,
+          "count": 11
+        },
+        {
+          "name": "Frogify",
+          "inclusion": 69,
+          "count": 11
+        },
+        {
+          "name": "All That Glitters",
+          "inclusion": 69,
+          "count": 11
+        },
+        {
+          "name": "Mortify",
+          "inclusion": 69,
+          "count": 11
+        },
+        {
+          "name": "Island",
+          "inclusion": 69,
+          "count": 48
+        },
+        {
+          "name": "Plains",
+          "inclusion": 69,
+          "count": 68
+        },
+        {
+          "name": "Swamp",
+          "inclusion": 69,
+          "count": 58
+        },
+        {
+          "name": "Smothering Tithe",
+          "inclusion": 63,
+          "count": 10
+        },
+        {
+          "name": "Empyrean Eagle",
+          "inclusion": 63,
+          "count": 10
+        },
+        {
+          "name": "Witching Well",
+          "inclusion": 63,
+          "count": 10
+        },
+        {
+          "name": "Evolving Wilds",
+          "inclusion": 63,
+          "count": 10
+        },
+        {
+          "name": "Lawmage's Binding",
+          "inclusion": 63,
+          "count": 10
+        },
+        {
+          "name": "Kaya's Wrath",
+          "inclusion": 56,
+          "count": 9
+        },
+        {
+          "name": "Prison Realm",
+          "inclusion": 56,
+          "count": 9
+        },
+        {
+          "name": "Sephara, Sky's Blade",
+          "inclusion": 56,
+          "count": 9
+        },
+        {
+          "name": "Mace of the Valiant",
+          "inclusion": 56,
+          "count": 9
+        },
+        {
+          "name": "Watery Grave",
+          "inclusion": 50,
+          "count": 8
+        },
+        {
+          "name": "Divine Visitation",
+          "inclusion": 50,
+          "count": 8
+        },
+        {
+          "name": "Winged Words",
+          "inclusion": 50,
+          "count": 8
+        },
+        {
+          "name": "Tranquil Cove",
+          "inclusion": 50,
+          "count": 8
+        },
+        {
+          "name": "Dismal Backwater",
+          "inclusion": 50,
+          "count": 8
+        },
+        {
+          "name": "Banish into Fable",
+          "inclusion": 50,
+          "count": 8
+        },
+        {
+          "name": "Azorius Guildgate",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Time Wipe",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Mana Geode",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Dance of the Manse",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Scoured Barrens",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Temple of Enlightenment",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Temple of Deceit",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Golden Egg",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Shinechaser",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Chemister's Insight",
+          "inclusion": 44,
+          "count": 7
+        },
+        {
+          "name": "Despark",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Shimmer Dragon",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Mirrormade",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Dimir Guildgate",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Orzhov Guildgate",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Scrabbling Claws",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Corridor Monitor",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Midnight Clock",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Guild Globe",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Animating Faerie // Bring to Life",
+          "inclusion": 38,
+          "count": 6
+        },
+        {
+          "name": "Hallowed Fountain",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Angelic Exaltation",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Dovin's Veto",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Fabled Passage",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Kasmina's Transmutation",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Massacre Girl",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Bag of Holding",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Shambling Suit",
+          "inclusion": 31,
+          "count": 5
+        },
+        {
+          "name": "Godless Shrine",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Ethereal Absolution",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Tezzeret, Master of the Bridge",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Emergence Zone",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Emry, Lurker of the Loch",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Omen of the Sea",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Archon of Sun's Grace",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Oath of Kaya",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Banishing Light",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Workshop Elders",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Ancestral Blade",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Staggering Insight",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "The Birth of Meletis",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Spinning Wheel",
+          "inclusion": 25,
+          "count": 4
+        },
+        {
+          "name": "Stolen by the Fae",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Chromatic Lantern",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Negate",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Shadowspear",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Rankle, Master of Pranks",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Dimir Locket",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Thief of Sanity",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Elite Guardmage",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Castle Vantress",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Alseid of Life's Bounty",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Dream Trawler",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Bloodsoaked Altar",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Clearwater Pathway // Murkwater Pathway",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Murderous Rider // Swift End",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Starlit Mantle",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Shark Typhoon",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Brazen Borrower // Petty Theft",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Omen of the Sun",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Sentinel's Eyes",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Skycat Sovereign",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Pacifism",
+          "inclusion": 19,
+          "count": 3
+        },
+        {
+          "name": "Leyline of Anticipation",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Soul-Guide Lantern",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Azorius Locket",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Gateway Plaza",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Scuttlemutt",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Realm-Cloaked Giant // Cast Off",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Glass Casket",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Doom Foretold",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Mire's Grasp",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Aphemia, the Cacophony",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Elspeth Conquers Death",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Hateful Eidolon",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Dead Weight",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Altar of the Pantheon",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Heliod's Intervention",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Luminous Broodmoth",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Dire Tactics",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Jubilant Skybonder",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Mystic Subdual",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Light of Hope",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Indulging Patrician",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Solemn Simulacrum",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Light of Promise",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Watcher of the Spheres",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Demonic Embrace",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Griffin Aerie",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Palladium Myr",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Dub",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Infernal Scarring",
+          "inclusion": 13,
+          "count": 2
+        },
+        {
+          "name": "Glorious Anthem",
+          "inclusion": 13,
+          "count": 2
+        }
+      ],
+      "limitedData": false
+    },
+    "syr gwyn, hero of ashvale": {
+      "source": "archidekt",
+      "numDecks": 9,
+      "cards": [
+        {
+          "name": "Mountain",
+          "inclusion": 100,
+          "count": 40
+        },
+        {
+          "name": "Plains",
+          "inclusion": 100,
+          "count": 44
+        },
+        {
+          "name": "Swamp",
+          "inclusion": 100,
+          "count": 37
+        },
+        {
+          "name": "Inspiring Veteran",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Steelclaw Lance",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Embereth Skyblazer",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Smitten Swordmaster // Curry Favor",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Foulmire Knight // Profane Insight",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Wintermoor Commander",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Tournament Grounds",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Arcane Signet",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Temple of Triumph",
+          "inclusion": 100,
+          "count": 9
+        },
+        {
+          "name": "Command Tower",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Belle of the Brawl",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Mace of the Valiant",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Knights' Charge",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Order of Midnight // Alter Fate",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Crystal Slipper",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Bloodfell Caves",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Colossus Hammer",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Knight of the Ebon Legion",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Godless Shrine",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Midnight Reaper",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Mortify",
+          "inclusion": 89,
+          "count": 8
+        },
+        {
+          "name": "Wind-Scarred Crag",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Venerable Knight",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Shining Armor",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Silverwing Squadron",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Embereth Shieldbreaker // Battle Display",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Syr Konrad, the Grim",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Ancestral Blade",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Scoured Barrens",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Icon of Ancestry",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Corpse Knight",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Despark",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Single Combat",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Evolving Wilds",
+          "inclusion": 78,
+          "count": 7
+        },
+        {
+          "name": "Rakdos Guildgate",
+          "inclusion": 67,
+          "count": 6
+        },
+        {
+          "name": "Boros Guildgate",
+          "inclusion": 67,
+          "count": 6
+        },
+        {
+          "name": "Skyknight Vanguard",
+          "inclusion": 67,
+          "count": 6
+        },
+        {
+          "name": "Orzhov Guildgate",
+          "inclusion": 67,
+          "count": 6
+        },
+        {
+          "name": "Skyknight Legionnaire",
+          "inclusion": 67,
+          "count": 6
+        },
+        {
+          "name": "Integrity // Intervention",
+          "inclusion": 67,
+          "count": 6
+        },
+        {
+          "name": "Fireborn Knight",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Marauder's Axe",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Mask of Immolation",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Bond of Discipline",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Ob Nixilis's Cruelty",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Response // Resurgence",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Embercleave",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "Temple of Silence",
+          "inclusion": 56,
+          "count": 5
+        },
+        {
+          "name": "The Circle of Loyalty",
+          "inclusion": 44,
+          "count": 4
+        },
+        {
+          "name": "Murderous Rider // Swift End",
+          "inclusion": 44,
+          "count": 4
+        },
+        {
+          "name": "Worthy Knight",
+          "inclusion": 44,
+          "count": 4
+        },
+        {
+          "name": "Blacklance Paragon",
+          "inclusion": 44,
+          "count": 4
+        },
+        {
+          "name": "Fervent Champion",
+          "inclusion": 33,
+          "count": 3
+        },
+        {
+          "name": "Stormfist Crusader",
+          "inclusion": 33,
+          "count": 3
+        },
+        {
+          "name": "Cavalier of Dawn",
+          "inclusion": 33,
+          "count": 3
+        },
+        {
+          "name": "Syr Alin, the Lion's Claw",
+          "inclusion": 33,
+          "count": 3
+        },
+        {
+          "name": "Oathsworn Knight",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Acclaimed Contender",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Temple of Malice",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Shadowspear",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Bedevil",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Sorin, Vengeful Bloodlord",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Blood Crypt",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Smothering Tithe",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Kaya's Wrath",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Cavalier of Night",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Resolute Rider",
+          "inclusion": 22,
+          "count": 2
+        },
+        {
+          "name": "Syr Gwyn, Hero of Ashvale",
+          "inclusion": 11,
+          "count": 3
+        },
+        {
+          "name": "Aryel, Knight of Windgrace",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Dauntless Bodyguard",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Argentum Armor",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Blackblade Reforged",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Bojuka Bog",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Buried Ruin",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Danitha Capashen, Paragon",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Emergence Zone",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Godsend",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Grappling Hook",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Gustcloak Cavalier",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Heartseeker",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Heirloom Blade",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Josu Vess, Lich Knight",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Khorvath Brightflame",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Kinsbaile Cavalier",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Knight Exemplar",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Knight of the White Orchid",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Leonin Shikari",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Loxodon Warhammer",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Moonsilver Spear",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Myriad Landscape",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Nomad Outpost",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Novice Knight",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Open the Armory",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Orzhov Signet",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Rakdos Signet",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Rogue's Passage",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Sigiled Sword of Valeron",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Sram, Senior Edificer",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Stoneforge Masterwork",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Sunforger",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Sunhome, Fortress of the Legion",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Unclaimed Territory",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Valiant Knight",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Vault of the Archangel",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Walking Atlas",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Spinning Wheel",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Ardenvale Tactician // Dizzying Swoop",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Mirror Shield",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Ruinous Ultimatum",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Solemn Simulacrum",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Basri's Lieutenant",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Soul Sear",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Fabled Passage",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Demonic Embrace",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Nahiri, Heir of the Ancients",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Bloodchief's Thirst",
+          "inclusion": 11,
+          "count": 1
+        },
+        {
+          "name": "Maul of the Skyclaves",
+          "inclusion": 11,
+          "count": 1
+        }
+      ],
+      "limitedData": false
+    },
+    "lucky the pizza dog": {
+      "source": "archidekt",
+      "numDecks": 1,
+      "cards": [
+        {
+          "name": "Night of the Sweets' Revenge",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Unauthorized Exit",
+          "name": "Ainok Guide",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Lava Spike",
+          "name": "Ainok Survivalist",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Ionize",
+          "name": "Mowu, Loyal Companion",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Skewer the Critics",
+          "name": "Mirri, Cat Warrior",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Fire // Ice",
+          "name": "Pridemalkin",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Flames of the Firebrand",
+          "name": "Territorial Scythecat",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Lightning Strike",
+          "name": "Scythe Leopard",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Rift Bolt",
+          "name": "Jungle Lion",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Chain Lightning",
+          "name": "Jedit Ojanen of Efrava",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Flame Rift",
+          "name": "Gilded Goose",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Tarfire",
+          "name": "Tough Cookie",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Shock",
+          "name": "Peregrin Took",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Blaze",
+          "name": "Tireless Provisioner",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Nevinyrral's Disk",
+          "name": "Feasting Troll King",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Bilbo, Luckwearer // Burglar's Plot",
+          "name": "Wicked Wolf",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Glamdring, Foe-hammer // Gleam of Death",
+          "name": "Torgal, A Fine Hound",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Wizard Class",
+          "name": "Forgotten Ancient",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Reliquary Tower",
+          "name": "Pollenbright Druid",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Spellbook",
+          "name": "Rishkar, Peema Renegade",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Galazeth Prismari",
+          "name": "Wildwood Scourge",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Arcanis the Omnipotent",
+          "name": "Scavenging Ooze",
           "inclusion": 100,
           "count": 1
         },
         {
-          "name": "Niv-Mizzet, the Firemind",
+          "name": "Sol Ring",
           "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Arcane Signet",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Witch's Oven",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Trail of Crumbs",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Hardened Scales",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Cultivate",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Rampant Growth",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Snakeskin Veil",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Tamiyo's Safekeeping",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Inspiring Call",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Return of the Wildspeaker",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Invigorating Surge",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Forest",
+          "inclusion": 100,
+          "count": 20
+        },
+        {
+          "name": "Gingerbread Cabin",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Oran-Rief, the Vastwood",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Castle Garenbrig",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Rogue's Passage",
+          "inclusion": 100,
+          "count": 1
+        },
+        {
+          "name": "Bristly Bill, Spine Sower",
+          "inclusion": 100,
+          "count": 1
+        }
+      ],
+      "limitedData": true
+    },
+    "elspeth, storm slayer": {
+      "source": "archidekt",
+      "numDecks": 2,
+      "cards": [
+        {
+          "name": "Abandoned Air Temple",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "United Front",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "No Witnesses",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Get Lost",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Enduring Innocence",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Caretaker's Talent",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Stroke of Midnight",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "The Queen of Dale",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Plains",
+          "inclusion": 100,
+          "count": 38
+        },
+        {
+          "name": "Novice Inspector",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Kinbinding",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Aang's Iceberg",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Belladonna Took",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Settle the Wreckage",
+          "inclusion": 100,
+          "count": 2
+        },
+        {
+          "name": "Season of the Burrow",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Hidden Grotto",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Adventurer's Inn",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Authority of the Consuls",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Descendant of Storms",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Toby, Beastie Befriender",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Sanguine Evangelist",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Dazzling Theater // Prop Room",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Riling Dawnbreaker // Signaling Roar",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Crystal Grotto",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Capital City",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Dawn's Truce",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Virtue of Loyalty // Ardenvale Fealty",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Hinterland Sanctifier",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Resolute Reinforcements",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Salt Road Packbeast",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Duty Beyond Death",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Fortune, Loyal Steed",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Voice of Victory",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Patchwork Banner",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Dalkovan Packbeasts",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Sheltered by Ghosts",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Heraldic Banner",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Volatile Fault",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Crystal Barricade",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Grand Entryway // Elegant Rotunda",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Makeshift Binding",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Invasion Reinforcements",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Cosmogrand Zenith",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Split Up",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Release the Dogs",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Unidentified Hovership",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Earth Kingdom Jailer",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Erode",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Clachan Festival",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Wojek Investigator",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Intrepid Rabbit",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Prideful Parent",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Fishing Pole",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Ajani, Caller of the Pride",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Divine Resilience",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Unstable Glyphbridge // Sandswirl Wanderglyph",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Scene of the Crime",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Oltec Cloud Guard",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Discerning Financier",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Lifecreed Duo",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Sunpearl Kirin",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Lightstall Inquisitor",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Glider Staff",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Leonin Vanguard",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Appa, Steadfast Guardian",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Case of the Uneaten Feast",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Banishing Light",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Sun-Blessed Healer",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Cathar Commando",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Eerie Interference",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Carrot Cake",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Hop to It",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Lake-town Lookout",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Goldmeadow Nomad",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "An Unexpected Party // At the Door",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Bulwark Ox",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Captain Jean-Luc Picard",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Federation Outpost",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Sandstorm Verge",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Final Showdown",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Day of Judgment",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Starfall Invocation",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Spectacular Pileup",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Ugin, Eye of the Storms",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Beza, the Bounding Spring",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Overlord of the Mistmoors",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Arid Archway",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Fountainport",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Treasure Map // Treasure Cove",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Outlaw Medic",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Solemn Simulacrum",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Adagia, Windswept Bastion",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Mentor of the Meek",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Summon: Knights of Round",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Emergency Eject",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Ultima",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Crawling Barrens",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Soulstone Sanctuary",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Make Your Move",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Felidar Retreat",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Ajani, Outland Chaperone",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "The Arkenstone // Seek the Heart",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Inspiring Overseer",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Exorcise",
+          "inclusion": 50,
+          "count": 1
+        },
+        {
+          "name": "Summon: Bahamut",
+          "inclusion": 50,
           "count": 1
         }
       ],
